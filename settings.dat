@@ -1,0 +1,19 @@
+{
+    "whatsapp_template": "Hello {parent},\nYour child {name} attended {sessions_count} sessions. Att. %: {att_pct}%. Paid: {paid}, Remaining: {rem}.",
+    "default_center": "Alpha Smouha",
+    "highlight_colors": {
+        "absence": "#ffcccc",
+        "payment": "#ccffcc"
+    },
+    "highlight_durations": {
+        "absence": 7,
+        "payment": 3
+    },
+    "visible_columns": [
+        "ID",
+        "Name",
+        "Center",
+        "Phone",
+        "Fees Status"
+    ]
+}

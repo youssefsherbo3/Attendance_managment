@@ -1,0 +1,24 @@
+{
+    "1001": {
+        "id": "1001",
+        "name": "tarek awed ",
+        "center": "Alpha Smouha",
+        "phone": "01221542425",
+        "parent_phone": "01003407055",
+        "total_fees": 0.0,
+        "fees_paid": 0.0,
+        "attendance": [],
+        "registration_date": "2026-06-25"
+    },
+    "1002": {
+        "id": "1002",
+        "name": "tarek",
+        "center": "Alpha Smouha",
+        "phone": "01221542425",
+        "parent_phone": "01003407055",
+        "total_fees": 70.0,
+        "fees_paid": 0.0,
+        "attendance": [],
+        "registration_date": "2026-06-25"
+    }
+}
